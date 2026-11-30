@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Language, LessonState } from '../types';
 import { FlagImage } from './FlagImage';
+import { NotificationToggle } from './NotificationToggle';
 
 export const MAX_FOCUS = 3;
 
@@ -76,6 +77,7 @@ export function Home({
   Change my languages
 </button>
       </div>
+      <NotificationToggle />
     </div>
   );
 }

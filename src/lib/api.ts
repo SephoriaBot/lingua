@@ -70,3 +70,5 @@ export const chatCall = (
   messages: { role: string; content: string }[],
   level: 'easy' | 'normal' | 'challenge' = 'normal'
 ) => post<{ reply: string }>('/api/chat', { scenarioId, messages, level });
+
+export const pushCall = (body: object) => post<{ ok: boolean }>('/api/push', body);
